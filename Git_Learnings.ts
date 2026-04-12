@@ -4,4 +4,4 @@ function greetUser(name: string): void {
     console.log(`Hello, ${name}! Happy learning!`);
 }
 
-greetUser("Ramu Lakshman");
+greetUser("Ramu Lakshman"); // comit 4
